@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Week 1 學習總表｜8/17–8/23</title>
+<style>
+  :root{
+    --bg:#f7f5f2;
+    --card:#ffffff;
+    --ink:#2a2622;
+    --sub:#6b6459;
+    --line:#e7e2da;
+    --cw:#c5622a;      /* Chip War - burnt orange */
+    --cw-bg:#fbeee5;
+    --ir:#2f6690;      /* IR - blue */
+    --ir-bg:#e8f0f6;
+    --notes:#7a6a9c;   /* Notes - muted purple */
+    --notes-bg:#efeaf5;
+    --gre2:#3f8a5c;    /* GRE - green */
+    --gre-bg:#e9f3ec;
+    --fin:#1f8a8c;     /* Finance - teal */
+    --fin-bg:#e4f3f3;
+    --accent:#c5622a;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Noto Sans TC",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.55;
+    padding:32px 16px 80px;
+  }
+  .wrap{max-width:920px;margin:0 auto;}
+  header{margin-bottom:28px;}
+  h1{font-size:1.7rem;margin:0 0 6px;letter-spacing:-0.01em;}
+  .sub{color:var(--sub);font-size:0.95rem;max-width:640px;}
+  .assumption{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:4px solid var(--accent);
+    border-radius:10px;
+    padding:14px 16px;
+    margin:18px 0 26px;
+    font-size:0.92rem;
+    color:#4a453e;
+  }
+  .assumption b{color:var(--ink);}
+  .legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px;}
+  .tag{
+    display:inline-flex;align-items:center;gap:6px;
+    padding:5px 11px;border-radius:999px;font-size:0.82rem;font-weight:600;
+  }
+  .tag.cw{background:var(--cw-bg);color:var(--cw);}
+  .tag.ir{background:var(--ir-bg);color:var(--ir);}
+  .tag.notes{background:var(--notes-bg);color:var(--notes);}
+  .tag.gre{background:var(--gre-bg);color:var(--gre2);}
+  .tag.fin{background:var(--fin-bg);color:var(--fin);}
+
+  .day{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    margin-bottom:18px;
+    overflow:hidden;
+  }
+  .day-head{
+    display:flex;justify-content:space-between;align-items:baseline;
+    padding:16px 20px 12px;
+    border-bottom:1px solid var(--line);
+  }
+  .day-head .date{font-size:1.05rem;font-weight:700;}
+  .day-head .note{font-size:0.82rem;color:var(--sub);}
+  .progress{font-size:0.8rem;color:var(--sub);font-variant-numeric:tabular-nums;}
+  table{width:100%;border-collapse:collapse;}
+  td{padding:10px 20px;border-bottom:1px solid var(--line);vertical-align:top;font-size:0.92rem;}
+  tr:last-child td{border-bottom:none;}
+  .time{width:108px;color:var(--sub);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:0.85rem;}
+  .content{width:100%;}
+  .content .desc{display:block;margin-top:3px;color:#4a453e;}
+  .cb-cell{width:34px;text-align:center;}
+  input[type=checkbox]{width:17px;height:17px;accent-color:var(--accent);cursor:pointer;}
+  .done .desc, .done .subj{opacity:0.45;text-decoration:line-through;}
+  .break-row td{color:var(--sub);font-size:0.82rem;font-style:italic;padding-top:6px;padding-bottom:6px;}
+
+  .strategy{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:var(--radius);
+    padding:22px 24px;
+    margin-top:32px;
+  }
+  .strategy h2{font-size:1.15rem;margin:0 0 12px;}
+  .strategy h3{font-size:0.98rem;margin:20px 0 8px;}
+  .strategy p{margin:6px 0;font-size:0.92rem;color:#4a453e;}
+  .backlog-table{width:100%;border-collapse:collapse;margin:10px 0;font-size:0.85rem;}
+  .backlog-table th,.backlog-table td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:center;}
+  .backlog-table th{color:var(--sub);font-weight:600;}
+  .backlog-table td.gap{font-weight:700;color:var(--cw);}
+  footer{margin-top:26px;color:var(--sub);font-size:0.8rem;text-align:center;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>📚 Week 1 學習總表｜8/17（一）– 8/23（日）</h1>
+    <div class="sub">整合原本兩張表（Chip War / Essentials of IR / 筆記 / GRE）＋ 新增的「股票＋財報基礎」計畫，改成單一每日時間表，方便照表操課、勾選進度。</div>
+  </header>
+
+  <div class="assumption">
+    <b>時間假設：</b>你說要「當全職工作去算」，所以這份時間表用 <b>09:00–16:30（約 7.5 小時，含休息與午餐）</b> 當作預設的一天，實際專注學習時間約 5.5 小時。如果你的作息不同，時段可以整體往後（或往前）平移，內容順序不受影響。
+  </div>
+
+  <div class="legend">
+    <span class="tag cw">📖 Chip War</span>
+    <span class="tag ir">🌐 Essentials of IR</span>
+    <span class="tag notes">📝 補筆記</span>
+    <span class="tag gre">🧠 GRE</span>
+    <span class="tag fin">💹 股票／財報</span>
+  </div>
+
+  <div id="days"></div>
+
+  <div class="strategy">
+    <h2>優化重點與策略備忘</h2>
+
+    <h3>1. 統一成一份「時間區塊模板」</h3>
+    <p>五條線同時進行很容易變成待辦清單而不是計畫，所以固定用同一套時段順序（新進度 → 舊科目 → 補筆記 → 新單字 → 累積複習），每天只換內容，不用每天重新想怎麼排。閱讀類（Chip War、IR）放在精神最好的早上；補筆記、GRE 這種偏機械性的放下午，不吃腦力高峰。</p>
+
+    <h3>2. Chip War 筆記債會越滾越大，這週先控制、別想完全清掉</h3>
+    <p>你現在閱讀進度 3 章/天，補筆記只有 2 章/天，落差每天大約多 1 章。實際算下來：</p>
+    <table class="backlog-table">
+      <thead><tr><th>日期</th><th>閱讀進度（累計到）</th><th>筆記進度（累計到）</th><th>落後幾章</th></tr></thead>
+      <tbody>
+        <tr><td>8/17</td><td>Ch.19</td><td>Ch.7</td><td class="gap">12</td></tr>
+        <tr><td>8/18</td><td>Ch.22</td><td>Ch.9</td><td class="gap">13</td></tr>
+        <tr><td>8/19</td><td>Ch.25</td><td>Ch.11</td><td class="gap">14</td></tr>
+        <tr><td>8/20</td><td>Ch.28</td><td>Ch.13</td><td class="gap">15</td></tr>
+        <tr><td>8/21</td><td>Ch.31</td><td>Ch.15</td><td class="gap">16</td></tr>
+        <tr><td>8/22</td><td>Ch.34</td><td>Ch.17</td><td class="gap">17</td></tr>
+        <tr><td>8/23</td><td>Ch.34（buffer）</td><td>~Ch.20</td><td class="gap">14</td></tr>
+      </tbody>
+    </table>
+    <p>這不是這週就能解決的問題，但值得先看見：落差會一路長到 17 章，8/23 靠 buffer 也只能拉回到落後 14 章。兩個可行選項，看你要哪個：</p>
+    <p><b>選項 A（穩住不再擴大）：</b>把補筆記從 2 章/天提到 3 章/天（大約多花 20–25 分鐘），落差就會停在 11 章左右不再擴大，之後找一個空檔專門清。</p>
+    <p><b>選項 B（先接受落後，Week 2 再處理）：</b>這週維持 2 章/天，但在下週的 buffer 日安排一次 2–3 小時的「補筆記馬拉松」，一次把落差打掉一大塊。這樣本週時間表不會被塞更滿。</p>
+    <p>下面的時間表先用「維持原計畫（2 章/天）」排，如果你選 A，只要把每天的補筆記時段從 60 分鐘延長到 80 分鐘、章節數改成 3 章即可。</p>
+
+    <h3>3. GRE 用累積複習，不要每天只背新的</h3>
+    <p>原表從 8/19 開始才寫「+review」，但單字如果只背一次很容易 3 天內忘光。這份時間表把複習提前到 8/18 就開始，而且是「累積式」：每天複習到目前為止背過的所有字（不只前一天），份量會隨週間增加，8/23 用整段時間做 120 詞的總複習，等於是一次 spaced repetition。</p>
+
+    <h3>4. 股票／財報這條線維持你原本的設計，只加一個小提醒</h3>
+    <p>主教材 The Five Rules for Successful Stock Investing 配合每日主題閱讀、不追頁數，這個做法很好，保留。Investopedia 查名詞（EPS、FCF、ROIC、balance sheet 等）建議在讀教材「當下」查，卡住立刻查完再往下讀，而不是先讀完整章再回頭查一輪，這樣理解會比較連貫。Damodaran 這週先不碰，等 Week 2 開始 valuation 主題再排進去，這個決定沒問題，維持。</p>
+  </div>
+
+  <footer>可以直接照這份表打勾使用；重新整理頁面勾選會重置，建議每天結束前截圖存一下當天完成度。</footer>
+</div>
+
+<script>
+const DATA = [
+  {
+    date: "8/17（一）", note: "",
+    blocks: [
+      {t:"09:00–10:30", tag:"cw", subj:"Chip War 閱讀", desc:"Ch.17–19"},
+      {t:"10:30–10:45", brk:true, desc:"休息"},
+      {t:"10:45–11:45", tag:"ir", subj:"Essentials of IR", desc:"Intro / overview"},
+      {t:"11:45–12:45", brk:true, desc:"午餐"},
+      {t:"12:45–13:45", tag:"fin", subj:"股票／財報", desc:"股票到底是什麼？Stock、shareholder、market cap、enterprise value；股價為什麼會變"},
+      {t:"13:45–14:00", brk:true, desc:"休息"},
+      {t:"14:00–15:00", tag:"notes", subj:"Chip War 補筆記", desc:"Ch.6–7"},
+      {t:"15:00–15:10", brk:true, desc:"休息"},
+      {t:"15:10–15:40", tag:"gre", subj:"GRE 新單字", desc:"20 詞"},
+      {t:"15:40–16:00", tag:"gre", subj:"GRE 複習", desc:"複習今天新背的 20 詞"},
+    ]
+  },
+  {
+    date: "8/18（二）", note: "",
+    blocks: [
+      {t:"09:00–10:30", tag:"cw", subj:"Chip War 閱讀", desc:"Ch.20–22"},
+      {t:"10:30–10:45", brk:true, desc:"休息"},
+      {t:"10:45–11:45", tag:"ir", subj:"Essentials of IR", desc:"Ch.1"},
+      {t:"11:45–12:45", brk:true, desc:"午餐"},
+      {t:"12:45–13:45", tag:"fin", subj:"股票／財報", desc:"商業模式：Revenue、COGS、gross profit、operating expenses；公司到底怎麼賺錢"},
+      {t:"13:45–14:00", brk:true, desc:"休息"},
+      {t:"14:00–15:00", tag:"notes", subj:"Chip War 補筆記", desc:"Ch.8–9"},
+      {t:"15:00–15:10", brk:true, desc:"休息"},
+      {t:"15:10–15:40", tag:"gre", subj:"GRE 新單字", desc:"20 詞"},
+      {t:"15:40–16:00", tag:"gre", subj:"GRE 累積複習", desc:"複習 8/17＋8/18 共 40 詞"},
+    ]
+  },
+  {
+    date: "8/19（三）", note: "",
+    blocks: [
+      {t:"09:00–10:30", tag:"cw", subj:"Chip War 閱讀", desc:"Ch.23–25"},
+      {t:"10:30–10:45", brk:true, desc:"休息"},
+      {t:"10:45–11:45", tag:"ir", subj:"Essentials of IR", desc:"Ch.1（延續）"},
+      {t:"11:45–12:45", brk:true, desc:"午餐"},
+      {t:"12:45–13:50", tag:"fin", subj:"股票／財報", desc:"Income Statement：Revenue → Gross Profit → Operating Income → Net Income → EPS，練習從上往下讀損益表"},
+      {t:"13:50–14:05", brk:true, desc:"休息"},
+      {t:"14:05–15:05", tag:"notes", subj:"Chip War 補筆記", desc:"Ch.10–11"},
+      {t:"15:05–15:15", brk:true, desc:"休息"},
+      {t:"15:15–15:45", tag:"gre", subj:"GRE 新單字", desc:"20 詞"},
+      {t:"15:45–16:05", tag:"gre", subj:"GRE 累積複習", desc:"複習 8/17–8/19 共 60 詞"},
+    ]
+  },
+  {
+    date: "8/20（四）", note: "",
+    blocks: [
+      {t:"09:00–10:30", tag:"cw", subj:"Chip War 閱讀", desc:"Ch.26–28"},
+      {t:"10:30–10:45", brk:true, desc:"休息"},
+      {t:"10:45–11:45", tag:"ir", subj:"Essentials of IR", desc:"Ch.2"},
+      {t:"11:45–12:45", brk:true, desc:"午餐"},
+      {t:"12:45–13:50", tag:"fin", subj:"股票／財報", desc:"Balance Sheet：Assets = Liabilities + Equity；cash、debt、inventory、goodwill、shareholders' equity"},
+      {t:"13:50–14:05", brk:true, desc:"休息"},
+      {t:"14:05–15:05", tag:"notes", subj:"Chip War 補筆記", desc:"Ch.12–13"},
+      {t:"15:05–15:15", brk:true, desc:"休息"},
+      {t:"15:15–15:45", tag:"gre", subj:"GRE 新單字", desc:"20 詞"},
+      {t:"15:45–16:05", tag:"gre", subj:"GRE 累積複習", desc:"複習 8/17–8/20 共 80 詞（可抽考，不用每個都逐一複習）"},
+    ]
+  },
+  {
+    date: "8/21（五）", note: "",
+    blocks: [
+      {t:"09:00–10:30", tag:"cw", subj:"Chip War 閱讀", desc:"Ch.29–31"},
+      {t:"10:30–10:45", brk:true, desc:"休息"},
+      {t:"10:45–11:45", tag:"ir", subj:"Essentials of IR", desc:"Ch.2（延續）"},
+      {t:"11:45–12:45", brk:true, desc:"午餐"},
+      {t:"12:45–13:50", tag:"fin", subj:"股票／財報", desc:"Cash Flow Statement：CFO / CFI / CFF；CapEx；為什麼 Net Income ≠ Cash Flow"},
+      {t:"13:50–14:05", brk:true, desc:"休息"},
+      {t:"14:05–15:05", tag:"notes", subj:"Chip War 補筆記", desc:"Ch.14–15"},
+      {t:"15:05–15:15", brk:true, desc:"休息"},
+      {t:"15:15–15:45", tag:"gre", subj:"GRE 新單字", desc:"20 詞"},
+      {t:"15:45–16:05", tag:"gre", subj:"GRE 累積複習", desc:"複習本週目前為止共 100 詞（抽考制）"},
+    ]
+  },
+  {
+    date: "8/22（六）", note: "",
+    blocks: [
+      {t:"09:00–10:30", tag:"cw", subj:"Chip War 閱讀", desc:"Ch.32–34"},
+      {t:"10:30–10:45", brk:true, desc:"休息"},
+      {t:"10:45–11:45", tag:"ir", subj:"Essentials of IR", desc:"Ch.3"},
+      {t:"11:45–12:45", brk:true, desc:"午餐"},
+      {t:"12:45–14:00", tag:"fin", subj:"股票／財報", desc:"FCF + 公司品質：FCF、FCF margin、ROIC；理解「成長快」和「好公司」不是同一件事"},
+      {t:"14:00–14:15", brk:true, desc:"休息"},
+      {t:"14:15–15:15", tag:"notes", subj:"Chip War 補筆記", desc:"Ch.16–17"},
+      {t:"15:15–15:25", brk:true, desc:"休息"},
+      {t:"15:25–15:55", tag:"gre", subj:"GRE 新單字", desc:"20 詞"},
+      {t:"15:55–16:15", tag:"gre", subj:"GRE 累積複習", desc:"複習本週共 120 詞（抽考制）"},
+    ]
+  },
+  {
+    date: "8/23（日）", note: "Buffer / Review 日",
+    blocks: [
+      {t:"09:30–11:00", tag:"cw", subj:"Chip War", desc:"補讀漏掉的章節，或重讀這週覺得模糊的段落"},
+      {t:"11:00–11:15", brk:true, desc:"休息"},
+      {t:"11:15–12:15", tag:"ir", subj:"Essentials of IR", desc:"buffer：補進度或複習這週三章重點"},
+      {t:"12:15–13:15", brk:true, desc:"午餐"},
+      {t:"13:15–14:45", tag:"notes", subj:"Chip War 補筆記", desc:"把筆記進度推到 ~Ch.20（約 Ch.18–20）"},
+      {t:"14:45–15:00", brk:true, desc:"休息"},
+      {t:"15:00–15:50", tag:"fin", subj:"股票／財報：Week 1 Review", desc:"把三張報表連起來；自己用口語解釋 Revenue、EPS、FCF、Debt、ROIC 之間的關係"},
+      {t:"15:50–16:00", brk:true, desc:"休息"},
+      {t:"16:00–16:50", tag:"gre", subj:"GRE 總複習", desc:"複習本週全部 120 詞"},
+    ]
+  },
+];
+
+const TAG_LABEL = {cw:"📖 Chip War", ir:"🌐 IR", notes:"📝 補筆記", gre:"🧠 GRE", fin:"💹 財報"};
+
+const container = document.getElementById('days');
+
+DATA.forEach((day, di) => {
+  const card = document.createElement('div');
+  card.className = 'day';
+
+  const head = document.createElement('div');
+  head.className = 'day-head';
+  head.innerHTML = `<div><span class="date">${day.date}</span> ${day.note ? `<span class="note">· ${day.note}</span>` : ''}</div><div class="progress" id="prog-${di}"></div>`;
+  card.appendChild(head);
+
+  const table = document.createElement('table');
+  const checkableCount = day.blocks.filter(b => !b.brk).length;
+  let doneCount = 0;
+
+  day.blocks.forEach((b, bi) => {
+    const tr = document.createElement('tr');
+    if (b.brk) {
+      tr.className = 'break-row';
+      tr.innerHTML = `<td class="time">${b.t}</td><td colspan="2">${b.desc}</td>`;
+    } else {
+      tr.innerHTML = `
+        <td class="time">${b.t}</td>
+        <td class="content">
+          <span class="tag ${b.tag}">${TAG_LABEL[b.tag]}</span>
+          <span class="subj" style="font-weight:600;margin-left:2px;">${b.subj}</span>
+          <span class="desc">${b.desc}</span>
+        </td>
+        <td class="cb-cell"><input type="checkbox" data-day="${di}"></td>
+      `;
+    }
+    table.appendChild(tr);
+  });
+  card.appendChild(table);
+  container.appendChild(card);
+
+  const updateProgress = () => {
+    const boxes = card.querySelectorAll('input[type=checkbox]');
+    let done = 0;
+    boxes.forEach(cb => { if (cb.checked) done++; });
+    document.getElementById(`prog-${di}`).textContent = `${done}/${checkableCount} 完成`;
+  };
+  card.querySelectorAll('input[type=checkbox]').forEach(cb => {
+    cb.addEventListener('change', (e) => {
+      const row = e.target.closest('tr');
+      row.classList.toggle('done', e.target.checked);
+      updateProgress();
+    });
+  });
+  updateProgress();
+});
+</script>
+</body>
+</html>
